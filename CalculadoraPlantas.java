@@ -1,5 +1,7 @@
 import java.util.Scanner;
 
+// Projeto Aula 2 - Calculadora da Dona Gabrielinha
+
 public class CalculadoraPlantas {
 
     public static void main(String[] args) {
